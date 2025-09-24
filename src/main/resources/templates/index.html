@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form th:action="@{/saudar} " method="post">
+        <label>Nome</label>
+        <input type="text" name="nome" placeholder="Insira seu nome" required>
+        <button type="submit">Enviar</button>
+    </form>
+    <p th:if= "${nome != null}">Olá,<strong th:text="${nome}"></strong></p>
+</body>
+</html>
